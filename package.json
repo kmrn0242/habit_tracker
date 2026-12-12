@@ -1,0 +1,11 @@
+{
+  "name": "habit-tracker-web",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A small habit tracker that runs in the browser and on phones.",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "test": "node --test"
+  }
+}
