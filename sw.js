@@ -1,5 +1,5 @@
 // Makes the app work offline. Change CACHE_VERSION whenever any file changes.
-const CACHE_VERSION = 'habit-tracker-v3';
+const CACHE_VERSION = 'habit-tracker-v4';
 const ASSETS = [
   './', './index.html', './style.css', './manifest.json',
   './icon-180.png', './icon-192.png', './icon-512.png',
